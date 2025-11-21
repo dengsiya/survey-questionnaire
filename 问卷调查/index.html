@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>盒里学 - 市场调研问卷</title>
+    <link rel="stylesheet" href="css/style.css">
+	<script src="js/script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <!-- Logo 区域 -->
+            <div class="logo-container" id="logoContainer">
+                <img src="img/a1.png" class="logo-img" >
+            </div>
+
+            <h1>市场调研问卷</h1>
+            <p>感谢您参与我们的项目调研！您的意见对我们非常重要</p>
+        </div>
+        
+        <div class="progress-bar">
+            <div class="progress" id="progress"></div>
+        </div>
+        
+        <!-- 问卷填写页面 -->
+        <div class="question-section" id="questionSection">
+            <!-- 问题1 -->
+            <div class="question active" id="q1">
+                <h2 class="question-title">1. 您目前是学生吗？</h2>
+                <div class="options">
+                    <label class="option">
+                        <input type="radio" name="q1" value="是"> 是，我是在校学生
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q1" value="毕业生"> 不是，我是毕业生
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q1" value="在职"> 不是，我是在职人士
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q1" value="其他"> 其他
+                    </label>
+                </div>
+            </div>
+            
+            <!-- 问题2 -->
+            <div class="question" id="q2">
+                <h2 class="question-title">2. 您平时使用什么方式学习新知识？</h2>
+                <div class="question-description">（可多选）</div>
+                <div class="checkbox-group">
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="q2" value="阅读书籍"> 阅读书籍
+                    </label>
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="q2" value="在线课程"> 在线课程
+                    </label>
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="q2" value="视频学习"> 视频学习（B站、YouTube等）
+                    </label>
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="q2" value="学习APP"> 学习类APP
+                    </label>
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="q2" value="实践项目"> 实践项目
+                    </label>
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="q2" value="其他"> 其他
+                    </label>
+                </div>
+            </div>
+            
+            <!-- 问题3 -->
+            <div class="question" id="q3">
+                <h2 class="question-title">3. 您对"游戏化学习"的了解程度如何？</h2>
+                <div class="question-description">游戏化学习是指将游戏元素（如积分、成就、排行榜等）融入学习过程</div>
+                <div class="rating-scale">
+                    <div class="rating-option" data-value="1">
+                        <div class="rating-number">1</div>
+                        <div class="rating-label">完全不了解</div>
+                    </div>
+                    <div class="rating-option" data-value="2">
+                        <div class="rating-number">2</div>
+                        <div class="rating-label">听说过</div>
+                    </div>
+                    <div class="rating-option" data-value="3">
+                        <div class="rating-number">3</div>
+                        <div class="rating-label">一般了解</div>
+                    </div>
+                    <div class="rating-option" data-value="4">
+                        <div class="rating-number">4</div>
+                        <div class="rating-label">比较了解</div>
+                    </div>
+                    <div class="rating-option" data-value="5">
+                        <div class="rating-number">5</div>
+                        <div class="rating-label">非常了解</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 问题4 -->
+            <div class="question" id="q4">
+                <h2 class="question-title">4. 您认为传统学习方式存在哪些痛点？</h2>
+                <div class="question-description">（可多选）</div>
+                <div class="checkbox-group">
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="q4" value="枯燥乏味"> 枯燥乏味，缺乏趣味性
+                    </label>
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="q4" value="缺乏动力"> 缺乏持续学习的动力
+                    </label>
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="q4" value="难以坚持"> 难以长期坚持
+                    </label>
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="q4" value="缺乏反馈"> 缺乏即时反馈和成就感
+                    </label>
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="q4" value="知识碎片"> 知识碎片化，难以系统化
+                    </label>
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="q4" value="社交缺失"> 缺乏社交互动和竞争
+                    </label>
+                </div>
+            </div>
+            
+            <!-- 问题5 -->
+            <div class="question" id="q5">
+                <h2 class="question-title">5. 您对"知识盲盒"这种学习形式的兴趣程度？</h2>
+                <div class="question-description">知识盲盒：每天随机获得不同领域的知识卡片，包含惊喜元素</div>
+                <div class="rating-scale">
+                    <div class="rating-option" data-value="1">
+                        <div class="rating-number">1</div>
+                        <div class="rating-label">毫无兴趣</div>
+                    </div>
+                    <div class="rating-option" data-value="2">
+                        <div class="rating-number">2</div>
+                        <div class="rating-label">不太感兴趣</div>
+                    </div>
+                    <div class="rating-option" data-value="3">
+                        <div class="rating-number">3</div>
+                        <div class="rating-label">一般</div>
+                    </div>
+                    <div class="rating-option" data-value="4">
+                        <div class="rating-number">4</div>
+                        <div class="rating-label">比较感兴趣</div>
+                    </div>
+                    <div class="rating-option" data-value="5">
+                        <div class="rating-number">5</div>
+                        <div class="rating-label">非常感兴趣</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 问题6 -->
+            <div class="question" id="q6">
+                <h2 class="question-title">6. 您最希望在学习盲盒中获得哪些类型的知识？</h2>
+                <div class="question-description">（可多选）</div>
+                <div class="checkbox-group">
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="q6" value="语言学习"> 语言学习（英语、日语等）
+                    </label>
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="q6" value="科学技术"> 科学技术知识
+                    </label>
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="q6" value="历史文化"> 历史与文化
+                    </label>
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="q6" value="生活技巧"> 生活实用技巧
+                    </label>
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="q6" value="冷知识"> 有趣冷知识
+                    </label>
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="q6" value="专业技能"> 专业技能知识
+                    </label>
+                </div>
+            </div>
+            
+            <!-- 问题7 -->
+            <div class="question" id="q7">
+                <h2 class="question-title">7. 您认为以下哪些功能最能提升学习体验？</h2>
+                <div class="question-description">（可多选）</div>
+                <div class="checkbox-group">
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="q7" value="成就系统"> 成就系统和勋章收集
+                    </label>
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="q7" value="排行榜"> 学习排行榜和好友PK
+                    </label>
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="q7" value="虚拟宠物"> 虚拟宠物养成（通过学习获得积分喂养）
+                    </label>
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="q7" value="知识游戏"> 知识相关的趣味小游戏
+                    </label>
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="q7" value="社区交流"> 学习社区和交流功能
+                    </label>
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="q7" value="个性化推荐"> 个性化知识推荐
+                    </label>
+                </div>
+            </div>
+            
+            <!-- 问题8 -->
+            <div class="question" id="q8">
+                <h2 class="question-title">8. 您愿意为优质的学习内容付费吗？</h2>
+                <div class="options">
+                    <label class="option">
+                        <input type="radio" name="q8" value="愿意付费"> 愿意，如果内容质量高
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q8" value="只接受免费"> 只接受完全免费
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q8" value="基础免费"> 基础功能免费，高级功能付费
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q8" value="看价格"> 看具体价格和内容价值
+                    </label>
+                </div>
+            </div>
+            
+            <!-- 问题9 -->
+            <div class="question" id="q9">
+                <h2 class="question-title">9. 您每天愿意花多少时间在使用学习类APP上？</h2>
+                <div class="options">
+                    <label class="option">
+                        <input type="radio" name="q9" value="15分钟以内"> 15分钟以内
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q9" value="15-30分钟"> 15-30分钟
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q9" value="30-60分钟"> 30-60分钟
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q9" value="1-2小时"> 1-2小时
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q9" value="2小时以上"> 2小时以上
+                    </label>
+                </div>
+            </div>
+            
+            <!-- 问题10 -->
+            <div class="question" id="q10">
+                <h2 class="question-title">10. 您对我们的项目有什么建议或想法？</h2>
+                <div class="question-description">请分享您对学习盲盒项目的任何想法、建议或期待</div>
+                <textarea class="text-input" id="q10Input" rows="5" placeholder="请输入您的建议..."></textarea>
+            </div>
+            
+            <!-- 项目预览 -->
+            <div class="project-preview">
+                <h3>项目简介：盒里学</h3>
+                <p>我们的项目是一个结合游戏化学习和知识探索的平台，通过盲盒机制让用户每天解锁不同领域的知识卡片，配合趣味游戏、虚拟宠物和社区交流，让学习变得更有趣、更持久。</p>
+                <p><strong>核心功能：</strong> 知识盲盒、趣味竞答、记忆游戏、虚拟猫猫喂养、学习社区</p>
+            </div>
+            
+            <!-- 导航按钮 -->
+            <div class="navigation">
+                <button class="btn btn-prev" id="prevBtn">上一题</button>
+                <button class="btn btn-next" id="nextBtn">下一题</button>
+            </div>
+        </div>
+        
+        <!-- 感谢页面 -->
+        <div class="thank-you" id="thankYou">
+            <h2>感谢参与！</h2>
+            <p>您的反馈对我们非常重要，我们将认真分析每一条建议</p>
+            <p>盒里学项目组 敬上</p>
+        </div>
+        
+        <!-- 密码保护页面 -->
+        <div class="password-section" id="passwordSection">
+            <h2>数据查看 - 需要管理员权限</h2>
+            <p>请输入管理员密码查看问卷数据</p>
+            
+            <div class="password-form">
+                <input type="password" class="password-input" id="adminPassword" placeholder="请输入管理员密码">
+                <div class="error-message" id="passwordError">密码错误，请重试</div>
+                <button class="btn btn-submit" id="checkPasswordBtn">验证密码</button>
+            </div>
+            
+            <div class="admin-info">
+                <strong>管理员提示：</strong><br>
+                此页面仅供项目组成员查看收集的问卷数据
+            </div>
+        </div>
+        
+        <!-- 数据查看页面 -->
+        <div class="data-section" id="dataSection">
+            <h2>问卷数据收集情况</h2>
+            
+            <div class="data-controls">
+                <button class="data-btn" id="exportDataBtn">导出数据</button>
+                <button class="data-btn" id="clearDataBtn">清空数据</button>
+                <button class="data-btn" id="backToSurveyBtn">返回问卷</button>
+                <button class="data-btn" id="lockDataBtn">锁定数据</button>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-value" id="totalResponses">0</div>
+                    <div class="stat-label">总收集数量</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="studentPercentage">0%</div>
+                    <div class="stat-label">学生比例</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="avgInterest">0</div>
+                    <div class="stat-label">平均兴趣度</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="completionRate">0%</div>
+                    <div class="stat-label">完成率</div>
+                </div>
+            </div>
+            
+            <h3>详细回复</h3>
+            <div id="responsesList"></div>
+        </div>
+    </div>
+	<script></script>
+    
+</body>
+</html>
